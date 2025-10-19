@@ -1,7 +1,3 @@
-<script setup lang="ts">
-import Alert from '~icons/mdi/ab-testing'
-</script>
-
 <template>
   <h1>You did it!</h1>
   <p>
@@ -9,5 +5,5 @@ import Alert from '~icons/mdi/ab-testing'
     documentation
   </p>
 
-  <Alert />
+  <i-mdi-alert></i-mdi-alert>
 </template>
